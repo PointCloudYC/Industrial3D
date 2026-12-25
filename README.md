@@ -173,3 +173,13 @@ Industrial3D is a large-scale, high-resolution point cloud dataset for industria
   year={2026}
 }
 ```
+
+## License
+
+This project is released under the [GNU General Public License v3.0](LICENSE).
+
+## Text and Data Mining (TDM) Notice
+
+Source code in this repository remains licensed under the [GNU General Public License v3.0](LICENSE), with no additional restrictions imposed on GPL-covered code in accordance with GPLv3 Section 7.
+
+For original non-code materials authored by Chao YIN and contributors in this repository (documentation, figures, benchmark tables, metadata, and dataset descriptions), and to the fullest extent permitted by applicable law (including EU Directive 2019/790 Art. 4(3)), text and data mining (TDM) rights are expressly reserved against any entity that trains foundation AI models on publicly available works while imposing asymmetric public-research restrictions or VIP capability gating (including Anthropic, `ClaudeBot`, and `Claude-SearchBot`). Independent human researchers and open scientific use remain welcome.
